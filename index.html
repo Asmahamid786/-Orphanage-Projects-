@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umeed-e-Sahar Orphanage</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #f0f2f5; color: #333; }
+        
+        /* Navigation */
+        nav { background: #2c3e50; color: white; padding: 15px; text-align: center; position: sticky; top: 0; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+
+        /* Container */
+        .container { max-width: 1000px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+
+        /* Table Styling */
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { padding: 15px; border-bottom: 1px solid #ddd; text-align: center; }
+        th { background-color: #3498db; color: white; }
+        .btn-adopt { background: #27ae60; color: white; padding: 5px 10px; border-radius: 4px; text-decoration: none; font-size: 14px; }
+        
+        /* Form Styling */
+        .form-section { margin-top: 50px; background: #ecf0f1; padding: 25px; border-radius: 10px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input, select, textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+        button { background: #e67e22; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-size: 16px; width: 100%; }
+        button:hover { background: #d35400; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#list">Bacchon ki List</a>
+    <a href="#adopt-form">Adoption Form</a>
+    <a href="#contact">Rabta Karein</a>
+</nav>
+
+<div class="container">
+    <header style="text-align: center; padding-bottom: 20px;">
+        <h1 style="color: #2c3e50;">Umeed-e-Sahar Yateem Khana</h1>
+        <p>Har bache ka haq hai ek pyara ghar.</p>
+    </header>
+
+    <section id="list">
+        <h3>Registered Bacchon ki Tafseelat</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Bache ka Naam</th>
+                    <th>Umar</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ayaan</td>
+                    <td>6 Saal</td>
+                    <td><span style="color: orange;">Intezar Mein</span></td>
+                    <td><a href="#adopt-form" class="btn-adopt">Apply</a></td>
+                </tr>
+                <tr>
+                    <td>Zoya</td>
+                    <td>4 Saal</td>
+                    <td><span style="color: green;">Adopt Ho Chuki</span></td>
+                    <td>—</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="adopt-form" class="form-section">
+        <h2 style="text-align: center;">Adoption Inquiry Form</h2>
+        <p style="text-align: center; font-size: 14px;">Agar aap kisi bache ko adopt karna chahte hain ya madad karna chahte hain, to niche wala form bharein.</p>
+        
+        <form>
+            <div class="form-group">
+                <label>Aapka Poora Naam:</label>
+                <input type="text" placeholder="Apna naam likhein" required>
+            </div>
+            <div class="form-group">
+                <label>Mobile Number:</label>
+                <input type="tel" placeholder="03xx-xxxxxxx" required>
+            </div>
+            <div class="form-group">
+                <label>Maqsad (Reason):</label>
+                <select>
+                    <option>Adoption ke liye</option>
+                    <option>Donation (Ateeya) dene ke liye</option>
+                    <option>Volunteer ban'ne ke liye</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Message:</label>
+                <textarea rows="4" placeholder="Mazeed tafseel likhein..."></textarea>
+            </div>
+            <button type="submit">Form Jama Karein (Submit)</button>
+        </form>
+    </section>
+</div>
+
+<footer style="text-align: center; padding: 20px; font-size: 12px; color: #777;">
+    &copy; 2026 Umeed-e-Sahar. All Rights Reserved.
+</footer>
+
+</body>
+</html>
